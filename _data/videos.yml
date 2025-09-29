@@ -1,0 +1,12 @@
+- title: "FDM - difusion 1D"
+  desc: "Esquema explicito e implicito (intro)."
+  tags: ["FDM","FLAC"]
+  mp4: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+  webm: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm"
+  poster: "/assets/posters/video1.jpg"
+
+- title: "FDM - estabilidad (CFL)"
+  desc: "Condicion de estabilidad y paso de tiempo (placeholder)."
+  tags: ["FDM","estabilidad"]
+  embed: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+  poster: "/assets/posters/video2.jpg"

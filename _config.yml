@@ -1,0 +1,10 @@
+title: "GeomechMotion - FDM (Diferencias Finitas)"
+description: "Intros visuales a diferencias finitas y conceptos de estabilidad."
+
+url: "https://geomechmotion.github.io"
+baseurl: "/fdm-intro"
+
+plugins:
+  - jekyll-remote-theme
+
+remote_theme: fongandrew/hydeout
